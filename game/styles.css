@@ -1,0 +1,14 @@
+/* Lantern Tide page shell: the game is one canvas, centred on a dark shore. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center;
+  background: radial-gradient(1200px 700px at 50% 30%, #1c2c47, #0a1220);
+  font-family: system-ui, sans-serif; color: #dfeaf4;
+}
+main { width: min(1280px, 100vw); padding: 10px; }
+canvas {
+  width: 100%; height: auto; display: block; border-radius: 14px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55); cursor: pointer;
+}
+.help { text-align: center; font-size: 15px; line-height: 1.5; margin: 10px 4px 2px; }
+.help b { color: #ffca6a; }
