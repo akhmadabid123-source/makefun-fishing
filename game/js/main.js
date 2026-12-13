@@ -181,8 +181,8 @@ canvas.addEventListener('mousedown', (e) => {
     return;
   }
   if (y > 70 && y < 114 && g.phase === 'idle') {
-    if (x < 640) g.spot = Math.min(2, Math.floor((x - 16) / 212));
-    else g.time = Math.min(3, Math.floor((x - 668) / 74));
+    if (x < 640) g.spot = Math.max(0, Math.min(2, Math.floor((x - 16) / 212)));
+    else g.time = Math.max(0, Math.min(3, Math.floor((x - 668) / 74)));
     return;
   }
   pressAction();
